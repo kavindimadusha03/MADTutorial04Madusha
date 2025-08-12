@@ -21,3 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "Version1"
 include(":app")
+include(":app")
+ 
